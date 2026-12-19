@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31321.278
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "sbc6800_emulator", "sbc6800_emulator.vcxproj", "{504CDCBB-8AB2-45C9-8923-D976688B724D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{504CDCBB-8AB2-45C9-8923-D976688B724D}.Debug|x64.ActiveCfg = Debug|x64
+		{504CDCBB-8AB2-45C9-8923-D976688B724D}.Debug|x64.Build.0 = Debug|x64
+		{504CDCBB-8AB2-45C9-8923-D976688B724D}.Debug|x86.ActiveCfg = Debug|Win32
+		{504CDCBB-8AB2-45C9-8923-D976688B724D}.Debug|x86.Build.0 = Debug|Win32
+		{504CDCBB-8AB2-45C9-8923-D976688B724D}.Release|x64.ActiveCfg = Release|x64
+		{504CDCBB-8AB2-45C9-8923-D976688B724D}.Release|x64.Build.0 = Release|x64
+		{504CDCBB-8AB2-45C9-8923-D976688B724D}.Release|x86.ActiveCfg = Release|Win32
+		{504CDCBB-8AB2-45C9-8923-D976688B724D}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E3E03DAA-791C-4F11-B4E7-283424B49EF1}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,4 @@
+Port 3
+HexFile D:\sbc6800\sbc6800_emulator\MIKBUG7F.HEX
+ShowTrace 1
+ImageFile sbc6800.bmp
